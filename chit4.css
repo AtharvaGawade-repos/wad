@@ -1,0 +1,9 @@
+div {
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    border-radius: 10px;
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            User Login
+        </title>
+        <style>
+            body {
+                display: inline;
+                align-items: center;
+                justify-content: center;
+                margin: 50px;
+                padding: 50px;
+            }
+            .container {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: auto;
+                border: solid black 5px;
+                height: 50vh;
+                width: 50vw;
+            }
+            input {
+                margin: 20px;
+                padding: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2> User Login Form </h2>
+        <div class="container">
+            <form onsubmit="return validateForm(event)">
+
+                User Name :
+                <input type="text" id="uName">
+                <div id="uNameError" class="error"></div>
+
+                Password :
+                <input type="password" id="pass">
+                <div id="passError" class="error"></div>
+
+                <button type="submit"> Log-in </button>
+
+            </form>
+        </div>
+        <script src="userLogin.js"></script>
+    </body>
+</html>

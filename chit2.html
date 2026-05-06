@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+        }
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        First Name:
+        <input type="text" id="fname">
+        <div class="error" id="fnameError"></div>
+
+        Last Name:
+        <input type="text" id="lname">
+        <div class="error" id="lnameError"></div>
+
+        Password:
+        <input type="password" id="password">
+        <div class="error" id="passError"></div>
+
+        Email:
+        <input type="text" id="email">
+        <div class="error" id="emailError"></div>
+
+        Mobile Number:
+        <input type="text" id="mobile">
+        <div class="error" id="mobileError"></div>
+
+        Address:
+        <textarea id="address"></textarea>
+        <div class="error" id="addressError"></div>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+<script src="chit2.js"></script>
+
+</body>
+</html>

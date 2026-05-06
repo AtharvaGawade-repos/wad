@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<head>
+        <title>
+            Registration Form
+        </title>
+        <style>
+            body {
+                display: inline;
+                align-items: center;
+                justify-content: center;
+                margin: 50px;
+                padding: 50px;
+            }
+            .container {
+                height: 95vh;
+                width: 500px;
+                display: flex;
+                align-items: space-evenly;
+                justify-content: space-evenly;
+                border: solid black 5px;
+                margin: auto;
+                padding: auto;
+            }
+            input, textarea {
+                margin: 20px;
+                padding: 20px;
+            }
+            button {
+                color: white;
+                background-color: blue;
+            }
+        </style>
+</head>
+<body> 
+    <h2>
+        Registration Form
+        <br>
+    </h2>
+    <div class="container">
+        <form onsubmit="return validateForm(event)">
+
+            First Name :
+            <input type="text" id="fname">
+            <div class="error" id="fnameError"></div>
+
+            Last Name :
+            <input type="text" id="lname">
+            <div class="error" id="lnameError"></div>
+
+            Password :
+            <input type="text" id="pass">
+            <div class="error" id="passError"></div>
+
+            Mobile number :
+            <input type="text" id="mNo">
+            <div class="error" id="mNoError"></div>
+
+            Email :
+            <input type="text" id="mail">
+            <div class="error" id="mailError"></div>
+
+            Address :
+            <textarea id="addr"></textarea>
+            <div class="error" id="addrError"></div>
+
+            <button type="submit"> Register </button>
+        </form>
+    </div>
+    <script src="registrationForm.js"></script>
+</body>
